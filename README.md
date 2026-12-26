@@ -14,3 +14,13 @@ A small reference on alligators: the two living species, how they live, and how 
 - [Conservation](docs/conservation.md): recovery, decline and current threats
 - [Safety](docs/safety.md): living and travelling in alligator country
 - [Glossary](docs/glossary.md): terms used in these docs
+
+## Local preview
+
+The site is built with [Zensical](https://zensical.org) and deployed to GitHub Pages on every push to `main`.
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/zensical serve
+```
